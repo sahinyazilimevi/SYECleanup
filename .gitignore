@@ -1,0 +1,19 @@
+# ============================================================
+#  SYECleanup — herkese açık depo koruması
+#  Bu depo YALNIZCA tanıtım sayfası, görseller ve gizlilik
+#  politikası içerir. Kaynak kod, keystore, derleme çıktısı,
+#  belge ve arşivler yayımlanmaz.
+# ============================================================
+*
+
+# --- Yayımlanan dosyalar (allowlist) ---
+!.gitignore
+!README.md
+!index.html
+!privacy-policy.html
+!appicon.png
+
+# --- Onaylanmış görseller eklendiğinde burada açılır ---
+# !Tanitim.jpg
+# !screenshots/
+# !screenshots/**

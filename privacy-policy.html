@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SYECleanup - Gizlilik Politikası</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f7fa;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #09193D;
+            border-bottom: 2px solid #0FB98C;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #0FB98C;
+            margin-top: 25px;
+        }
+        .highlight {
+            background-color: #f0f9ff;
+            padding: 15px;
+            border-left: 4px solid #0FB98C;
+            margin: 20px 0;
+        }
+        .feedback {
+            background-color: #fff8e1;
+            padding: 15px;
+            border-left: 4px solid #E0A800;
+            margin: 20px 0;
+        }
+        .footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            font-size: 0.9em;
+            color: #666;
+        }
+        ul {
+            margin: 15px 0;
+            padding-left: 25px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>SYECleanup Gizlilik Politikası</h1>
+        <p><strong>Son güncelleme:</strong> 30 Kasım 2026</p>
+
+        <div class="highlight">
+            <strong>Üç ayrı konu — karıştırılmamalı:</strong><br/>
+            <strong>(a) Temizlik &amp; analiz:</strong> SYECleanup, <strong>temizlik ve performans çalışması için kişisel veri toplamaz</strong>,
+            kullanıcı dosyalarınızı hiçbir sunucuya göndermez; işlemler tamamen cihazınızda yerel gerçekleşir.
+            Uygulama <strong>kullanım/analitik telemetrisi içermez</strong>; yalnızca beklenmeyen bir teknik hata oluştuğunda
+            sınırlı bir <strong>hata raporu</strong> gönderilir (bkz. 5.1).<br/>
+            <strong>(b) Geri bildirim:</strong> Ancak <strong>siz kendiniz geri bildirim gönderirseniz</strong>, o geri bildirim
+            (kişisel veri içerebilir) <strong>sunucuya iletilir</strong>. Aşağıdaki <strong>“Geri Bildirim”</strong> bölümüne bakın.<br/>
+            <strong>(c) Sponsor içeriği:</strong> Açılışta ve banner’a dokunulduğunda sponsor kampanyası için ağ isteği yapılır;
+            kişisel veri gönderilmez (bkz. 5.2).
+        </div>
+
+        <h2>1. Kişisel Veri Toplama</h2>
+        <p>Temizlik, tarama, medya analizi ve pil/etki analizi için kişisel veri toplanmaz, saklanmaz veya paylaşılmaz;
+        tüm bu veri işlemleri cihazınızın yerel depolama alanında gerçekleşir. Kullanıcı belgeleri, fotoğraflar veya kişisel
+        dosyalara erişilmez. <strong>İki istisna vardır:</strong> (1) <strong>sizin açıkça başlattığınız geri bildirim</strong>
+        (bkz. 4. Geri Bildirim); bu geri bildirimde ilettiğiniz bilgiler — ve opsiyonel olarak e-posta adresiniz — sunucuya gönderilir.
+        (2) beklenmeyen bir teknik hata anında otomatik gönderilen <strong>sınırlı hata raporu</strong> (bkz. 5.1); bu rapor
+        dosya içeriği, fotoğraf, belge veya e-posta adresi içermez.</p>
+
+        <h2>2. Uygulama İzinleri</h2>
+        <p>Uygulama, dosya temizleme ve geri bildirim işlevleri için aşağıdaki Android izinlerini ister:</p>
+        <ul>
+            <li><strong>INTERNET</strong>: <strong>Geri bildirim gönderimi</strong> (<code>https://sahinyazilimevi.com/api/v1/feedback</code>),
+            <strong>teknik hata raporu</strong> (bkz. 5.1), sponsor kampanyası sorgusu ve uygulama durum kontrolü için kullanılır.
+            <strong>Kişisel veri yalnızca sizin tetiklediğiniz geri bildirimle gönderilir;</strong> otomatik aktarım, hata raporu
+            ve sponsor isteğiyle sınırlıdır ve bu isteklerde dosyalarınız veya e-posta adresiniz yer almaz.</li>
+            <li><strong>ACCESS_NETWORK_STATE</strong>: Ağ bağlantısı durumunu kontrol etmek için kullanılır.</li>
+            <li><strong>READ_EXTERNAL_STORAGE</strong>: Geçici dosyalar, önbellek ve sistem kalıntılarının taranması ve temizlenmesi için kullanılır.</li>
+            <li><strong>MANAGE_EXTERNAL_STORAGE</strong>: Sistem genelindeki kalıntı dosyalarının temizlenmesi için istenir (isteğe bağlı).</li>
+        </ul>
+
+        <h2>3. Veri Saklama ve İşleme</h2>
+        <p>Uygulama, cihazınızın yerel depolama alanında yalnızca kendi önbellek ve geçici dosyalarını oluşturur.
+        Kullanıcı belgeleri, fotoğraflar veya kişisel dosyalara erişilmez. Temizleme işlemi sırasında yalnızca
+        geçici ve önbellek dosyalarına müdahale edilir. Taranan içerik ve dosya listeleri <strong>hiçbir sunucuya gönderilmez</strong>;
+        ağ üzerinden yalnızca 5.1’deki teknik hata raporu ve 5.2’deki sponsor istekleri çıkar.</p>
+
+        <h2>4. Geri Bildirim (Kullanıcı Tetiklemeli, Sunucuya Gönderilir)</h2>
+        <div class="feedback">
+            <p><strong>Geri Bildirim &amp; Öneri ekranından bir geri bildirim gönderdiğinizde,</strong>
+            uygulama <code>https://sahinyazilimevi.com/api/v1/feedback</code> adresine <strong>HTTPS üzerinden JSON POST</strong> gönderir.
+            Bu <strong>otomatik değildir</strong>; yalnızca siz <strong>“Geri Bildirimi Gönder”</strong> dediğinizde olur ve
+            <strong>göndermezseniz hiçbir veri toplanmaz.</strong>
+            İletim başarısız olursa (bağlantı yok veya sunucu yanıt vermiyor) uygulama bunu size açıkça bildirir;
+            geri bildirim cihazda saklanmaz, yalnızca yazdığınız metin ekranda kalır ve dilerseniz tekrar gönderebilirsiniz.</p>
+            <p>Gönderilen alanlar:</p>
+            <ul>
+                <li><strong>Uygulama kodu</strong> (<code>SYECLEANUP</code>) ve <strong>uygulama sürümü</strong></li>
+                <li><strong>Geri bildirim türü</strong>: Öneri / Yeni Özellik · Hata / Sorun Bildirimi · Memnuniyet / Teşekkür</li>
+                <li><strong>Memnuniyet puanı</strong>: 1–5 yıldız</li>
+                <li><strong>Mesajınız / açıklamanız</strong> (en az 5 karakter; içindekiler sunucuya iletilir)</li>
+                <li><strong>İletişim e-postası — OPSİYONEL</strong>; boş bırakırsanız gönderilmez (<code>null</code>);
+                doldurursanız size geri dönüş/soru yanıtlama amacıyla sunucuya iletilir</li>
+                <li><strong>Cihaz bilgisi</strong>: cihaz modeli, platform (ör. Android/Windows/iOS), işletim sistemi sürümü</li>
+                <li><strong>Zaman damgası</strong> (UTC)</li>
+            </ul>
+            <p><strong>Amaç:</strong> sorunları çözmek, özellikleri iyileştirmek ve isteğe bağlı olarak size geri dönüş yapmak.
+            <strong>E-posta kişisel veridir</strong> ve yalnızca siz eklerseniz gönderilir. Mesaj içeriğinden kaçınmak isterseniz
+            kişisel bilgi yazmayın.</p>
+        </div>
+
+        <h2>5. Üçüncü Parti Servisler ve Ağ İstekleri</h2>
+        <ul>
+            <li><strong>Geri bildirim sunucusu:</strong> kullanıcı tetiklemeli geri bildirim, <strong>Şahin Yazılım Evi</strong>’nin
+            <code>sahinyazilimevi.com</code> altyapısına (<code>/api/v1/feedback</code>) iletilir.</li>
+            <li><strong>Teknik hata raporu:</strong> beklenmeyen hatalarda <code>/api/v1/telemetri/hata-bildir</code> adresine
+            sınırlı tanılama verisi gönderilir (bkz. 5.1).</li>
+            <li><strong>Sponsor sistemi:</strong> sponsor kampanyası sorgusu ve tıklama bildirimi için Şahin Yazılım Evi’nin
+            sponsor servisi kullanılır (bkz. 5.2).</li>
+        </ul>
+
+        <h2>5.1 Teknik Hata Raporu (otomatik)</h2>
+        <p>Uygulama beklenmeyen bir hata (çökme, görsel yükleme hatası, bozuk önbellek vb.) yaşadığında, sorunun teşhis
+        edilebilmesi için <code>sahinyazilimevi.com</code> altyapısına HTTPS üzerinden bir hata raporu gönderilir.
+        Bu rapor <strong>sizin bir işleminizle tetiklenmez</strong>, ancak <strong>kullanım alışkanlıklarınızı izlemez</strong>
+        ve reklam/analitik amaçlı kullanılmaz.</p>
+        <p>Gönderilen alanlar:</p>
+        <ul>
+            <li><strong>Uygulama kodu</strong> (<code>SYECLEANUP</code>) ve <strong>uygulama sürümü</strong></li>
+            <li><strong>Hata kodu ve hata mesajı</strong></li>
+            <li><strong>Teknik yığın izi</strong> (stack trace) — nadiren dosya yolu içerebilir</li>
+            <li><strong>Hatanın oluştuğu ekran/bileşen adı</strong> (ör. <code>AdPopupPage</code>)</li>
+            <li><strong>Platform bilgisi</strong> (ör. Android / Windows / iOS) ve <strong>zaman damgası</strong> (UTC)</li>
+        </ul>
+        <p>Bu raporda <strong>dosya içeriği, fotoğraf, kişisel belge, rehber bilgisi veya e-posta adresiniz yer almaz</strong>.</p>
+
+        <h2>5.2 Sponsor Sistemi</h2>
+        <p>Sponsor duyurusu göstermek için Şahin Yazılım Evi’nin sponsor sistemi kullanılır. İki ağ isteği oluşur:</p>
+        <ul>
+            <li><strong>Kampanya sorgusu:</strong> uygulama açılışında arka planda, gösterilecek aktif kampanya sorgulanır
+            (uygulama kodu: <code>SYECLEANUP</code>, ardından <code>GENEL</code>). Yalnızca kampanya bilgisi ve görseli indirilir.</li>
+            <li><strong>Tıklama bildirimi:</strong> banner’a dokunursanız, hangi kampanyaya tıklandığını ölçmek için
+            <strong>kampanya kimliği</strong> gönderilir.</li>
+        </ul>
+        <p>Bu isteklerde <strong>adınız, e-posta adresiniz, dosyalarınız veya dosya listeleriniz gönderilmez.</strong>
+        (Bu, kullanıcı tetiklemeli geri bildirimden ve 5.1’deki hata raporundan ayrıdır.)</p>
+
+        <h2>6. Çocukların Gizliliği</h2>
+        <p>Uygulama 13 yaş altındaki çocuklardan kişisel bilgi toplamaz ve onlara yönelik reklam içermez.
+        <strong>13 yaş altı çocuklardan geri bildirim üzerinden kişisel bilgi gönderilmemelidir.</strong></p>
+
+        <h2>7. Değişiklikler</h2>
+        <p>Bu gizlilik politikası zaman içinde güncellenebilir. Değişiklikler uygulama içindeki "Hakkında" sayfasında
+        ve bu web sayfasında yayımlanacaktır.</p>
+
+        <div class="footer">
+            <h2>İletişim</h2>
+            <p>Gizlilik politikanız hakkında sorularınız için: <strong>sahinyazilimevi.com</strong></p>
+            <p>Uygulama: SYECleanup v1.0.0 | Geliştirici: Şahin Yazılım Evi</p>
+        </div>
+    </div>
+</body>
+</html>
