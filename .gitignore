@@ -16,6 +16,11 @@
 !screenshots/
 !screenshots/**
 
-# --- Onaylanmış görseller eklendiğinde burada açılır ---
-# !screenshots/
-# !screenshots/**
+# --- Yerel geliştirme dosyaları (yayınlanmaz) ---
+SYECleanup.sln
+*.slnx
+*.user
+.vs/
+obj/
+bin/
+LocalNuGet/*.nupkg
